@@ -33,7 +33,7 @@ Accepts a JSON body with a `messages` array (OpenAI format). Detects characters,
 {
 	"messages": [
 		{ "role": "system", "content": "<character>...</character>" },
-		{ "role": "user", "content": "Alice: Hello!" }
+		{ "role": "user", "content": "user: Hello!" }
 	]
 }
 ```
